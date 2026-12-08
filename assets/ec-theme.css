@@ -1,0 +1,203 @@
+/* ===== Easy Computer Education — design refresh (loads after the theme CSS) ===== */
+:root{
+  --ec-primary:#2448d8; --ec-primary-2:#4f7cff; --ec-deep:#0f1d5c; --ec-ink:#1b2240; --ec-muted:#64708f;
+  --ec-accent:#ff7a1a; --ec-wa:#1fae5b; --ec-wa-2:#25d366; --ec-bg:#f5f7fc; --ec-line:#e4e8f3;
+  --ec-radius:16px; --ec-shadow:0 10px 30px -12px rgba(20,40,120,.22); --ec-shadow-sm:0 4px 14px -6px rgba(20,40,120,.18);
+  --ec-font:"Plus Jakarta Sans",Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+body{font-family:var(--ec-font)!important;color:var(--ec-ink);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,h5,h6,.entry-title,.product-title,.klb-page-title,.widget-title,.button,button,input,select,textarea{font-family:var(--ec-font)!important}
+a{transition:color .2s}
+::selection{background:var(--ec-primary);color:#fff}
+
+/* ---------- top bar + header ---------- */
+.site-header .header-top,.store-notice{background:linear-gradient(90deg,var(--ec-deep),var(--ec-primary))!important;color:#fff}
+.store-notice *{color:#fff!important}
+.site-header .header-main{border-bottom:1px solid var(--ec-line)}
+.header-search .search-form input[type=search]{border-radius:999px!important;background:var(--ec-bg)!important;border:1px solid var(--ec-line)!important;padding-left:22px!important}
+.header-search .search-form input[type=search]:focus{border-color:var(--ec-primary)!important;box-shadow:0 0 0 4px rgba(36,72,216,.12)}
+.header-search .search-form button{border-radius:999px!important}
+.site-header .header-nav{border-bottom:1px solid var(--ec-line);box-shadow:0 6px 18px -14px rgba(15,29,92,.35)}
+.primary-menu .menu>li>a{font-weight:700!important;letter-spacing:.02em;border-radius:999px;padding-left:14px!important;padding-right:14px!important}
+.primary-menu .menu>li:hover>a,.primary-menu .menu>li.current-menu-item>a{background:#eef2ff!important;color:var(--ec-primary)!important}
+.primary-menu .menu>li>a[href="/enroll-now/"]{background:linear-gradient(135deg,var(--ec-accent),#ff9a3d)!important;color:#fff!important;box-shadow:0 6px 16px -6px rgba(255,122,26,.7)}
+.all-categories>a{border-radius:999px!important;background:linear-gradient(135deg,var(--ec-primary),var(--ec-primary-2))!important}
+
+/* ---------- buttons ---------- */
+.button,.button-primary,a.button,button.button,.elementor-button{border-radius:999px!important;font-weight:700!important;transition:transform .2s,box-shadow .2s,background .2s!important}
+.button-primary,.button.button-primary,.elementor-button{background:linear-gradient(135deg,var(--ec-primary),var(--ec-primary-2))!important;border-color:transparent!important;color:#fff!important}
+.button:hover,.elementor-button:hover{transform:translateY(-2px);box-shadow:var(--ec-shadow-sm)}
+.button-info-default,.button.button-info-default{border-radius:999px!important}
+
+/* ---------- section headings ---------- */
+.module-header .entry-title,.site-module .entry-title{font-weight:800!important;letter-spacing:-.01em;color:var(--ec-ink)}
+.module-header .entry-title{position:relative;padding-left:14px}
+.module-header .entry-title:before{content:"";position:absolute;left:0;top:.15em;bottom:.15em;width:4px;border-radius:4px;background:linear-gradient(var(--ec-accent),var(--ec-primary))}
+.klb-page-title{font-weight:800!important;letter-spacing:-.02em}
+
+/* ---------- course (product) cards ---------- */
+.products{gap:0}
+.products .product .product-wrapper,.site-module .product .product-wrapper{border-radius:var(--ec-radius);transition:transform .25s,box-shadow .25s;background:#fff}
+.products .product:hover .product-wrapper{transform:translateY(-4px);box-shadow:var(--ec-shadow)}
+.products .product .thumbnail-wrapper img{border-radius:12px}
+.products .product .product-title a{font-weight:700;color:var(--ec-ink)}
+.products .product .product-title a:hover{color:var(--ec-primary)}
+.product-available,.stock.in-stock,.product-meta .in-stock,.quantity-button,.product-button-group,.cart-with-quantity{display:none!important}
+.products.column-5,.products.column-4,.products{border-radius:var(--ec-radius)}
+.product-type-1 .products,.site-module .products{border-color:var(--ec-line)!important}
+.badge,.onsale{border-radius:999px!important}
+
+/* ---------- home blocks ---------- */
+.module-slider .slider-item,.site-slider{border-radius:22px;overflow:hidden}
+.module-banner .banner-wrapper,.module-banner{border-radius:var(--ec-radius);overflow:hidden}
+.module-banner .banner-wrapper{transition:transform .25s,box-shadow .25s}
+.module-banner .banner-wrapper:hover{transform:translateY(-3px);box-shadow:var(--ec-shadow)}
+.widget,.site-module .widget{border-radius:var(--ec-radius)}
+.category-detail,.entry-category{border-radius:12px}
+
+/* ---------- footer ---------- */
+.site-footer .footer-iconboxes{background:var(--ec-bg);border-top:1px solid var(--ec-line)}
+.site-footer .iconbox .iconbox-icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#fff;box-shadow:var(--ec-shadow-sm);color:var(--ec-primary)}
+.site-footer .iconbox .iconbox-icon svg{width:24px;height:24px}
+.site-footer .iconbox-detail span{font-weight:700;color:var(--ec-ink)}
+.site-footer .footer-widgets{background:linear-gradient(160deg,var(--ec-deep),#18287a 60%,#1d3196);color:#cfd6ff}
+.site-footer .footer-widgets .widget-title{color:#fff!important;font-weight:800}
+.site-footer .footer-widgets a{color:#cfd6ff!important}
+.site-footer .footer-widgets a:hover{color:#fff!important}
+.site-footer .footer-widgets.border-enable{border:0!important}
+.site-footer .footer-subscribe,.site-footer .footer-contacts,.site-footer .footer-bottom{background:#0b1547;color:#aeb8ea;border-color:rgba(255,255,255,.08)!important}
+.site-footer .footer-bottom a,.site-footer .footer-contacts a{color:#fff!important}
+.site-copyright,.site-copyright *{color:#aeb8ea!important}
+
+/* ---------- shared bits ---------- */
+.ec-container{max-width:1270px;margin:0 auto;padding:0 15px}
+.ec-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font-weight:700;font-size:15px;line-height:1;cursor:pointer;text-decoration:none!important;transition:transform .2s,box-shadow .2s,filter .2s;white-space:nowrap}
+.ec-btn svg{width:20px;height:20px;flex:none}
+.ec-btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.ec-btn--primary{background:linear-gradient(135deg,var(--ec-primary),var(--ec-primary-2));color:#fff!important;box-shadow:0 10px 22px -10px rgba(36,72,216,.8)}
+.ec-btn--wa{background:linear-gradient(135deg,var(--ec-wa),var(--ec-wa-2));color:#fff!important;box-shadow:0 10px 22px -10px rgba(31,174,91,.9)}
+.ec-btn--ghost{background:#fff;color:var(--ec-ink)!important;border:1px solid var(--ec-line)}
+.ec-btn--ghost:hover{border-color:var(--ec-primary);color:var(--ec-primary)!important}
+.ec-btn--light{background:#fff;color:var(--ec-deep)!important}
+.ec-btn--outline-light{background:transparent;color:#fff!important;border:1.5px solid rgba(255,255,255,.55)}
+
+/* ---------- enroll form ---------- */
+.ec-enroll{background:#fff;border:1px solid var(--ec-line);border-radius:20px;box-shadow:var(--ec-shadow);overflow:hidden;max-width:560px;margin:0 auto;text-align:left}
+.ec-enroll__head{padding:22px 24px 18px;background:radial-gradient(120% 140% at 100% 0,#5b86ff 0,transparent 55%),linear-gradient(135deg,var(--ec-deep),var(--ec-primary));color:#fff}
+.ec-enroll__badge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);padding:5px 10px;border-radius:999px}
+.ec-enroll__title{color:#fff!important;font-size:24px!important;font-weight:800!important;margin:10px 0 4px!important;letter-spacing:-.01em}
+.ec-enroll__sub{margin:0;color:#dbe3ff;font-size:14px}
+.ec-enroll__form{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;padding:20px 24px 22px}
+.ec-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.ec-field--full{grid-column:1/-1}
+.ec-field label{font-size:12.5px;font-weight:700;color:var(--ec-ink);margin:0}
+.ec-field label b{color:#e0383e}
+.ec-field label span{color:var(--ec-muted);font-weight:500}
+.ec-field input,.ec-field select,.ec-field textarea{width:100%;height:auto;font-size:14.5px;color:var(--ec-ink);background:var(--ec-bg);border:1.5px solid transparent;border-radius:12px;padding:11px 13px;outline:0;transition:border-color .2s,box-shadow .2s,background .2s;margin:0;box-shadow:none}
+.ec-field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2364708f' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.ec-field textarea{resize:vertical;min-height:62px}
+.ec-field input:focus,.ec-field select:focus,.ec-field textarea:focus{background:#fff;border-color:var(--ec-primary);box-shadow:0 0 0 4px rgba(36,72,216,.12)}
+.ec-field .is-invalid{border-color:#e0383e!important;background:#fff5f5}
+.ec-enroll__error{grid-column:1/-1;margin:0;font-size:13px;color:#c0262d;background:#fff1f1;border-radius:10px;padding:8px 12px}
+.ec-enroll .ec-btn--wa{width:100%;padding:15px;font-size:16px;margin-top:4px}
+.ec-enroll__note{margin:0;text-align:center;font-size:12px;color:var(--ec-muted)}
+@media (max-width:520px){.ec-enroll__form{grid-template-columns:1fr;padding:18px}.ec-enroll__head{padding:20px 18px 16px}}
+
+/* ---------- CTA band (before footer) ---------- */
+.ec-cta{padding:30px 0 50px}
+.ec-cta__box{position:relative;overflow:hidden;border-radius:26px;padding:38px 42px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  background:radial-gradient(80% 140% at 100% 0,rgba(255,122,26,.45),transparent 55%),linear-gradient(135deg,var(--ec-deep),var(--ec-primary));color:#fff;box-shadow:var(--ec-shadow)}
+.ec-cta__box:after{content:"";position:absolute;right:-60px;bottom:-80px;width:260px;height:260px;border-radius:50%;border:40px solid rgba(255,255,255,.06)}
+.ec-cta h2{color:#fff!important;font-size:30px!important;font-weight:800!important;margin:0 0 6px!important;letter-spacing:-.02em}
+.ec-cta p{margin:0;color:#dbe3ff;font-size:15.5px}
+.ec-cta__actions{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+@media (max-width:640px){.ec-cta__box{padding:28px 22px}.ec-cta h2{font-size:24px!important}}
+
+/* ---------- home: why-us strip ---------- */
+.ec-why{padding:40px 0 10px}
+.ec-why__head{text-align:center;max-width:640px;margin:0 auto 26px}
+.ec-eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ec-accent);margin-bottom:8px}
+.ec-why__head h2{font-size:32px!important;font-weight:800!important;letter-spacing:-.02em;margin:0 0 8px!important}
+.ec-why__head p{color:var(--ec-muted);margin:0}
+.ec-why__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.ec-why__item{background:#fff;border:1px solid var(--ec-line);border-radius:18px;padding:22px;transition:transform .25s,box-shadow .25s}
+.ec-why__item:hover{transform:translateY(-4px);box-shadow:var(--ec-shadow)}
+.ec-why__icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;margin-bottom:14px;background:linear-gradient(135deg,var(--ec-primary),var(--ec-primary-2))}
+.ec-why__item:nth-child(2) .ec-why__icon{background:linear-gradient(135deg,#ff7a1a,#ffb067)}
+.ec-why__item:nth-child(3) .ec-why__icon{background:linear-gradient(135deg,#1fae5b,#5fd88d)}
+.ec-why__item:nth-child(4) .ec-why__icon{background:linear-gradient(135deg,#8b3dff,#c08bff)}
+.ec-why__icon svg{width:24px;height:24px}
+.ec-why__item h3{font-size:17px!important;font-weight:800!important;margin:0 0 6px!important}
+.ec-why__item p{font-size:14px;color:var(--ec-muted);margin:0;line-height:1.55}
+@media (max-width:991px){.ec-why__grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.ec-why__grid{grid-template-columns:1fr}.ec-why__head h2{font-size:26px!important}}
+
+/* ---------- course page ---------- */
+.single-content .product-header .product_title{font-size:34px!important;font-weight:800!important;letter-spacing:-.02em;line-height:1.2}
+.single-content .single-wrapper{border-radius:22px!important;box-shadow:var(--ec-shadow-sm)}
+.single-content .product-images img{border-radius:18px}
+.ec-course-meta{display:flex;flex-wrap:wrap;gap:8px;margin:2px 0 16px}
+.ec-chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;background:var(--ec-bg);color:var(--ec-ink);border:1px solid var(--ec-line)}
+.ec-chip--hot{background:#fff3ea;color:#c4570b;border-color:#ffd9bd}
+.ec-chip--blue{background:#eef2ff;color:var(--ec-primary);border-color:#d7e0ff}
+.ec-course-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}
+.ec-fact{background:var(--ec-bg);border-radius:14px;padding:13px 14px}
+.ec-fact small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ec-muted);margin-bottom:3px}
+.ec-fact strong{font-size:15px;color:var(--ec-ink);font-weight:800}
+.ec-course-actions{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 4px}
+.ec-perks{list-style:none;margin:0;padding:18px;border-radius:18px;background:linear-gradient(160deg,#f3f6ff,#fff);border:1px solid var(--ec-line)}
+.ec-perks__title{font-weight:800;font-size:15px;margin:0 0 10px;color:var(--ec-ink)}
+.ec-perks li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:14px;color:var(--ec-ink);font-weight:600}
+.ec-perks li svg{flex:none;width:20px;height:20px;color:var(--ec-wa);margin-top:1px}
+.ec-course-body{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:34px;align-items:start;margin-top:34px}
+.ec-course-body .ec-enroll{position:sticky;top:20px;max-width:none}
+.ec-syllabus{background:#fff;border:1px solid var(--ec-line);border-radius:22px;padding:30px 34px}
+.ec-syllabus>h2:first-child{font-size:13px!important;font-weight:800!important;letter-spacing:.1em;text-transform:uppercase;color:var(--ec-accent)!important;margin:0 0 6px!important}
+.ec-syllabus h3.ec-h{font-size:24px!important;font-weight:800!important;letter-spacing:-.01em;margin:22px 0 10px!important;color:var(--ec-ink)}
+.ec-syllabus h2:not(:first-child),.ec-syllabus h4{font-size:17px!important;font-weight:800!important;margin:18px 0 8px!important;padding:12px 16px;border-radius:12px;background:var(--ec-bg);color:var(--ec-deep)!important}
+.ec-syllabus hr{display:none}
+.ec-syllabus ul{list-style:none;padding-left:4px;margin:0 0 6px}
+.ec-syllabus ul li{position:relative;padding:4px 0 4px 28px}
+.ec-syllabus ul li p{margin:0}
+.ec-syllabus ul li:before{content:"";position:absolute;left:2px;top:9px;width:16px;height:16px;border-radius:50%;background:#e3f8ec url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='8'%3E%3Cpath d='M1 4l3 3 5-6' fill='none' stroke='%231fae5b' stroke-width='2'/%3E%3C/svg%3E") center/10px no-repeat}
+.ec-syllabus p{line-height:1.7;color:#3a4260}
+.single-content .woocommerce-tabs .tabs,.single-content #tab-reviews,.single-content .reviews_tab{display:none!important}
+.single-content .woocommerce-tabs{border:0!important;padding:0!important}
+.single-content .woocommerce-tabs .panel{display:block!important;padding:0!important;border:0!important}
+.related.products>h2,.up-sells>h2{font-weight:800!important}
+@media (max-width:1100px){.ec-course-body{grid-template-columns:1fr}.ec-course-body .ec-enroll{position:static}}
+@media (max-width:767px){.ec-course-facts{grid-template-columns:repeat(2,1fr)}.ec-syllabus{padding:22px 18px}.single-content .product-header .product_title{font-size:26px!important}}
+
+/* ---------- enroll-now / contact pages ---------- */
+.ec-enroll-page{display:grid;grid-template-columns:minmax(0,1fr) 500px;gap:40px;align-items:center;padding:10px 0 20px}
+.ec-enroll-page h2{font-size:38px!important;font-weight:800!important;letter-spacing:-.02em;line-height:1.15;margin:0 0 12px!important}
+.ec-enroll-page h2 em{font-style:normal;background:linear-gradient(135deg,var(--ec-primary),var(--ec-accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ec-enroll-page .lead{color:var(--ec-muted);font-size:16.5px;margin:0 0 22px}
+.ec-steps{list-style:none;padding:0;margin:0 0 24px;counter-reset:s}
+.ec-steps li{counter-increment:s;display:flex;gap:14px;align-items:center;padding:9px 0;font-weight:600}
+.ec-steps li:before{content:counter(s);width:34px;height:34px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--ec-primary),var(--ec-primary-2))}
+.ec-contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ec-contact-card{display:flex;gap:10px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--ec-bg);color:var(--ec-ink)!important;font-weight:700;font-size:14px;text-decoration:none!important}
+.ec-contact-card small{display:block;font-weight:600;color:var(--ec-muted);font-size:12px}
+.ec-contact-card svg{width:22px;height:22px;color:var(--ec-primary);flex:none}
+.ec-contact-form-wrap{padding:10px 0 20px}
+@media (max-width:991px){.ec-enroll-page{grid-template-columns:1fr}.ec-enroll-page h2{font-size:30px!important}}
+@media (max-width:520px){.ec-contact-cards{grid-template-columns:1fr}}
+.klb-page .klb-post:empty{display:none}
+.ec-chip svg{width:15px;height:15px;flex:none}
+.single-content .product-detail{display:block!important}
+.single-content .product-detail>.column{width:100%!important;max-width:none!important;flex:none!important;padding-left:0!important;padding-right:0!important}
+.single-content .product-detail>.column.product-icons{margin-top:20px;background:none!important;border:0!important;padding:0!important}
+.ec-perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:2px 14px}
+.ec-perks li.ec-perks__title{grid-column:1/-1}
+.single-content .product-detail>.column.product-icons{display:block!important;margin-left:0!important}
+.single-content .product-icons .ec-perks{width:100%}
+.site-footer .footer-contacts .entry-title,.site-footer .footer-contacts h4{color:#fff!important;font-weight:800}
+.site-footer .footer-contacts span{color:#aeb8ea!important}
+.site-footer .footer-contacts .phone-icon{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.2)!important;color:#fff!important}
+.site-footer .footer-contacts .phone-icon i{color:#fff!important}
+.site-footer .site-mobile-app{display:none!important}
+.site-footer .site-social a{background:rgba(255,255,255,.1)!important;color:#fff!important;border:0!important}
+.site-footer .site-social a:hover{background:var(--ec-primary-2)!important}
+.site-footer .site-payments img{border-radius:10px}
+.site-footer .footer-menu a{color:#cfd6ff!important}
